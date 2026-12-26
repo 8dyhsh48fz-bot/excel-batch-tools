@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-batch-tools"
+version = "0.1.0"
+description = "Merge multiple .xlsx files into one sheet and batch-rename files with a prefix, from the command line."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["excel", "xlsx", "openpyxl", "merge", "batch-rename", "cli", "automation"]
+dependencies = ["openpyxl>=3.1"]
+
+[project.scripts]
+excel-batch-tools = "excel_batch_tools.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["excel_batch_tools*"]

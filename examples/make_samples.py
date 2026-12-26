@@ -10,6 +10,8 @@
     python -m excel_batch_tools merge examples/sample_data 合并结果.xlsx
 """
 
+from __future__ import annotations
+
 import sys
 from pathlib import Path
 
@@ -22,7 +24,7 @@ SAMPLES = {
 }
 
 
-def make_samples(target_dir):
+def make_samples(target_dir: str | Path) -> Path:
     target = Path(target_dir)
     target.mkdir(parents=True, exist_ok=True)
     for filename, rows in SAMPLES.items():

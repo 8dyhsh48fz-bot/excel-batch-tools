@@ -3,6 +3,8 @@
 等价于 ``python -m excel_batch_tools ...``，逻辑都在 excel_batch_tools 包里。
 """
 
+from __future__ import annotations
+
 import sys
 
 from excel_batch_tools.cli import main

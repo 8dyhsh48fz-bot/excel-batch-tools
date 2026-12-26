@@ -1,0 +1,20 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 测试与工具缓存
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 示例脚本生成的演示数据与合并结果（可重新生成，不入库）
+examples/sample_data/
+合并结果.xlsx
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

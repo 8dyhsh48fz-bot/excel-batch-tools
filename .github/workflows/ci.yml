@@ -12,7 +12,13 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        python-version: ["3.9", "3.11", "3.12"]
+        python-version: ["3.11", "3.12"]
+        include:
+          # ubuntu-latest 已是 Ubuntu 26.04，不再提供 Python 3.9，3.9 固定用 ubuntu-22.04 跑
+          - os: ubuntu-22.04
+            python-version: "3.9"
+          - os: windows-latest
+            python-version: "3.9"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
